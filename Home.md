@@ -64,10 +64,17 @@ transition: box-shadow 0.28s ease-in-out;
 
 
 #### Regular
-* Body Open Sans
+* Open Sans
 * Regular
 * 14 pt
 <img width="165" alt="Screen Shot 2020-04-12 at 4 46 30 PM" src="https://user-images.githubusercontent.com/43038199/79080749-365e7c80-7cdd-11ea-90f1-d38e437c98dd.png">
+
+#### Descriptor text
+* Open Sans
+* Regular
+* 9 pt
+* Text Color #9D9D9D
+<img width="368" alt="Screen Shot 2020-04-12 at 5 00 28 PM" src="https://user-images.githubusercontent.com/43038199/79081013-26479c80-7cdf-11ea-8227-fd125e2b4c74.png">
 
 
 #### Menu 
