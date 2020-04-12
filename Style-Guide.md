@@ -39,7 +39,7 @@ EVERYTHING ELSE NEEDS TO BE UPDATED
 * Text Highlight Color #EFBD88
 * Highlight Box Color #EFBD88 with 18% Opacity 
 
-<img width="296" alt="Screen Shot 2020-04-10 at 8 42 01 AM" src="https://user-images.githubusercontent.com/43038199/78995114-491f5880-7b07-11ea-812c-f484c006d8de.png">
+<img width="334" alt="Screen Shot 2020-04-10 at 8 38 27 AM" src="https://user-images.githubusercontent.com/43038199/78994900-ca2a2000-7b06-11ea-8ad7-dd46c1a94c43.png">	
 
 #### Regular Open Sans
 * Regular
