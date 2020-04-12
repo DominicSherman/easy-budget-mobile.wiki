@@ -15,19 +15,36 @@ EVERYTHING ELSE NEEDS TO BE UPDATED
 
 ```
 enum Color {
-    black = '#111111',
-    blue = '#1972E7',
-    dark = '#1D1D1D',
-    darkBlue = '#103765',
+    offBlack = '#111111',
+    shockBlue = '#1972E7',
+    darkNavy = '#103765',
     darkFont = '#1D1D1D',
     darkGrey = '#303030',
-    green = '#80B328',
+    brightGreen = '#80B328',
     lightGrey = '#EFF2F3',
-    orange = '#FFC689',
-    red = '#A4262C',
+    sunflower = '#FFC689',
+    peach = '#A4262C',
     white = '#FFF'
 }
 ```
+```
+// Card Shadows
+.card-shadow {
+    box-shadow: 0 0 0 1px rbga (0,0,0,0.06),
+                           0 1px 3px 0 rgba (0,0,0,0.12),
+                           0 2px 1px -1px rgba (0,0,0,0.08);
+transition: box-shadow 0.28s ease-in-out;
+}
+
+
+.card-shadow-hover {
+    box-shadow: 0 2px 2px 0 rbga (0,0,0,0.1),
+                           0 3px 1px -2px rgba (0,0,0,0.08),
+                           0 1px 5px  0 rgba (0,0,0,0.12);
+
+}
+```
+
 
 ## Text
 
@@ -36,7 +53,7 @@ enum Color {
 * **Bold** 
 * CAPS 
 * 20 pt
-<img width="483" alt="Screen Shot 2020-04-09 at 11 33 14 AM" src="https://user-images.githubusercontent.com/43038199/78918413-03568780-7a56-11ea-90c6-f069a562efbb.png">
+<img width="258" alt="Screen Shot 2020-04-11 at 8 07 10 PM" src="https://user-images.githubusercontent.com/43038199/79080385-fcd84200-7cd9-11ea-8291-55410b5fd054.png">
 
 #### Large
 * H2 Montserrat
@@ -67,10 +84,10 @@ enum Color {
 ```
 const textStyles = StyleSheet.create({
     large: {
-        fontFamily: 'Montserrat-Black',
+        fontFamily: 'Montserrat-Bold',
         fontSize: 16,
-        fontWeight: '600'
-    },
+        },
+
     medium: {
         fontFamily: 'Montserrat-Black',
         fontSize: 20,
