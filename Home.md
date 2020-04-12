@@ -28,13 +28,13 @@ EVERYTHING ELSE NEEDS TO BE UPDATED
 * 20 pt
 <img width="325" alt="Screen Shot 2020-04-10 at 8 27 24 AM" src="https://user-images.githubusercontent.com/43038199/78994240-2b50f400-7b05-11ea-98ed-cf3427fa51bf.png">
 
-#### Regular
+#### Small
 * H3 Montserrat
 * **Bold**
 * 12 pt
 <img width="306" alt="Screen Shot 2020-04-10 at 8 34 31 AM" src="https://user-images.githubusercontent.com/43038199/78994608-20e32a00-7b06-11ea-8116-9451c6a85948.png">
 
-#### Regular Light
+#### Small
 * **Bold**
 * 12 pt
 * Text Color #707070
