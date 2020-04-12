@@ -27,7 +27,7 @@ enum Color {
     red = '#A4262C',
     white = '#FFF'
 }
-``
+```
 
 ## Text
 
