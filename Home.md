@@ -25,6 +25,7 @@ enum Color {
     sunflower = '#FFC689',
     peach = '#A4262C',
     white = '#FFF'
+    faintGrey = '#9D9D9D'
 }
 ```
 ```
@@ -58,23 +59,26 @@ transition: box-shadow 0.28s ease-in-out;
 #### Large
 * H2 Montserrat
 * **Bold**
-* 20 pt
-<img width="325" alt="Screen Shot 2020-04-10 at 8 27 24 AM" src="https://user-images.githubusercontent.com/43038199/78994240-2b50f400-7b05-11ea-98ed-cf3427fa51bf.png">
+* 16 pt
+<img width="293" alt="Screen Shot 2020-04-11 at 8 11 12 PM" src="https://user-images.githubusercontent.com/43038199/79080674-9143a400-7cdc-11ea-810f-a1806a502742.png">
 
-#### Small
-* H3 Montserrat
+
+#### Regular
+* Body Open Sans
+* Regular
+* 14 pt
+<img width="165" alt="Screen Shot 2020-04-12 at 4 46 30 PM" src="https://user-images.githubusercontent.com/43038199/79080749-365e7c80-7cdd-11ea-90f1-d38e437c98dd.png">
+
+
+#### Menu 
 * **Bold**
 * 12 pt
-<img width="306" alt="Screen Shot 2020-04-10 at 8 34 31 AM" src="https://user-images.githubusercontent.com/43038199/78994608-20e32a00-7b06-11ea-8116-9451c6a85948.png">
-
-#### Small
-* **Bold**
-* 12 pt
-* Text Color #707070
+* Text Color #103765
 * Text Highlight Color #EFBD88
 * Highlight Box Color #EFBD88 with 18% Opacity 
 
-<img width="334" alt="Screen Shot 2020-04-10 at 8 38 27 AM" src="https://user-images.githubusercontent.com/43038199/78994900-ca2a2000-7b06-11ea-8ad7-dd46c1a94c43.png">	
+<img width="192" alt="Screen Shot 2020-04-12 at 4 57 01 PM" src="https://user-images.githubusercontent.com/43038199/79080951-a588a080-7cde-11ea-8514-eec07516a7ad.png">
+	
 
 #### Regular Open Sans
 * Regular
@@ -82,7 +86,18 @@ transition: box-shadow 0.28s ease-in-out;
 * 16 pt
       
 ```
-const textStyles = StyleSheet.create({
+const textStyles = StyleSheet.create({    
+
+    large-caps: {
+        fontFamily: 'Montserrat-Bold',
+        fontSize: 20,
+        },
+
+    large-white: {
+        fontFamily: 'Montserrat-Bold',
+        fontSize: 20,
+        },
+
     large: {
         fontFamily: 'Montserrat-Bold',
         fontSize: 16,
@@ -91,7 +106,7 @@ const textStyles = StyleSheet.create({
     medium: {
         fontFamily: 'Montserrat-Black',
         fontSize: 20,
-        fontWeight: '400'
+       
     },
     regular: {
         fontFamily: 'Montserrat-Black',
