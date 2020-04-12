@@ -13,6 +13,22 @@ EVERYTHING ELSE NEEDS TO BE UPDATED
 * Foreground Box Widget Color ##FFFFFF
 * Widget Drop Shadow X 0 Y 3 B 6
 
+```
+enum Color {
+    black = '#111111',
+    blue = '#1972E7',
+    dark = '#1D1D1D',
+    darkBlue = '#103765',
+    darkFont = '#1D1D1D',
+    darkGrey = '#303030',
+    green = '#80B328',
+    lightGrey = '#EFF2F3',
+    orange = '#FFC689',
+    red = '#A4262C',
+    white = '#FFF'
+}
+``
+
 ## Text
 
 #### Title
@@ -48,5 +64,34 @@ EVERYTHING ELSE NEEDS TO BE UPDATED
 * Open Sans
 * 16 pt
       
+```
+const textStyles = StyleSheet.create({
+    large: {
+        fontFamily: 'Montserrat-Black',
+        fontSize: 16,
+        fontWeight: '600'
+    },
+    medium: {
+        fontFamily: 'Montserrat-Black',
+        fontSize: 20,
+        fontWeight: '400'
+    },
+    regular: {
+        fontFamily: 'Montserrat-Black',
+        fontSize: 16,
+        fontWeight: '400'
+    },
+    small: {
+        fontFamily: 'Montserrat-Black',
+        fontSize: 14,
+        fontWeight: '400'
+    },
+    title: {
+        fontFamily: 'Montserrat-Black',
+        fontSize: 20,
+        fontWeight: '700'
+    }
+});
 
+```
 
