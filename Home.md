@@ -45,8 +45,8 @@ transition: box-shadow 0.28s ease-in-out;
 ```
 
 ## Text
+```
 const textStyles = StyleSheet.create({    
-
     large-caps: {
         fontFamily: 'Montserrat-Bold',
         fontSize: 20,
