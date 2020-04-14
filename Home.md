@@ -1,6 +1,7 @@
 # Style Guide
 
 [Light Mode Prototypes](https://xd.adobe.com/view/955933f3-9b29-4d19-4f6a-95b622faa84a-e368/)
+
 [Dark Mode Prototypes](https://xd.adobe.com/view/8bf34b19-a2d3-490f-5d8c-be6d8c0ae52e-fdc2/)
 
 ## Colors
