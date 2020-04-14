@@ -2,8 +2,6 @@
 
 [Prototypes](https://xd.adobe.com/view/955933f3-9b29-4d19-4f6a-95b622faa84a-e368/)
 
-EVERYTHING ELSE NEEDS TO BE UPDATED
-
 ## Colors
 
 * Text Color #707070
@@ -46,53 +44,7 @@ transition: box-shadow 0.28s ease-in-out;
 }
 ```
 
-
 ## Text
-
-#### Title
-* H1 MONTSERRAT
-* **Bold** 
-* CAPS 
-* 20 pt
-<img width="258" alt="Screen Shot 2020-04-11 at 8 07 10 PM" src="https://user-images.githubusercontent.com/43038199/79080385-fcd84200-7cd9-11ea-8291-55410b5fd054.png">
-
-#### Large
-* H2 Montserrat
-* **Bold**
-* 16 pt
-<img width="293" alt="Screen Shot 2020-04-11 at 8 11 12 PM" src="https://user-images.githubusercontent.com/43038199/79080674-9143a400-7cdc-11ea-810f-a1806a502742.png">
-
-
-#### Regular
-* Open Sans
-* Regular
-* 14 pt
-<img width="165" alt="Screen Shot 2020-04-12 at 4 46 30 PM" src="https://user-images.githubusercontent.com/43038199/79080749-365e7c80-7cdd-11ea-90f1-d38e437c98dd.png">
-
-#### Descriptor text
-* Open Sans
-* Regular
-* 9 pt
-* Text Color #9D9D9D
-<img width="368" alt="Screen Shot 2020-04-12 at 5 00 28 PM" src="https://user-images.githubusercontent.com/43038199/79081013-26479c80-7cdf-11ea-8227-fd125e2b4c74.png">
-
-
-#### Menu 
-* **Bold**
-* 12 pt
-* Text Color #103765
-* Text Highlight Color #EFBD88
-* Highlight Box Color #EFBD88 with 18% Opacity 
-
-<img width="192" alt="Screen Shot 2020-04-12 at 4 57 01 PM" src="https://user-images.githubusercontent.com/43038199/79080951-a588a080-7cde-11ea-8514-eec07516a7ad.png">
-	
-
-#### Regular Open Sans
-* Regular
-* Open Sans
-* 16 pt
-      
-```
 const textStyles = StyleSheet.create({    
 
     large-caps: {
