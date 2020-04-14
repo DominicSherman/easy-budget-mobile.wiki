@@ -14,7 +14,7 @@
 ```
 enum Color {
     offBlack = '#111111',
-    shockBlue = '#1972E7',
+    blueBonnet = '#1972E7',
     darkNavy = '#103765',
     darkFont = '#1D1D1D',
     darkGrey = '#303030',
