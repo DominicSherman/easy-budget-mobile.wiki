@@ -31,13 +31,13 @@ enum Color {
 ```
 // Card Shadows
 .card-shadow {
-    box-shadow: 0 0 0 1px rbga (0,0,0,0.06), 0 1px 3px 0 rgba (0,0,0,0.12), 0 2px 1px -1px rgba (0,0,0,0.08);
+   box-shadow: 0 0 0 1px rbga (0,0,0,0.06), 0 1px 3px 0 rgba (0,0,0,0.12), 0 2px 1px -1px rgba (0,0,0,0.08);
    transition: box-shadow 0.28s ease-in-out;
 }
 
 
 .card-shadow-hover {
-    box-shadow: 0 2px 2px 0 rbga (0,0,0,0.1), 0 3px 1px -2px rgba (0,0,0,0.08), 0 1px 5px  0 rgba (0,0,0,0.12);
+   box-shadow: 0 2px 2px 0 rbga (0,0,0,0.1), 0 3px 1px -2px rgba (0,0,0,0.08), 0 1px 5px  0 rgba (0,0,0,0.12);
 }
 ```
 
