@@ -4,26 +4,26 @@
 
 ## Colors
 
-* Text Color #707070
-* Text Highlight Color #EFBD88
-* Highlight Box Color #EFBD88 with 18% Opacity
-* BG Screen Color #F2F2F2
-* Foreground Box Widget Color ##FFFFFF
-* Widget Drop Shadow X 0 Y 3 B 6
-
 ```
-enum Color {
-    offBlack = '#111111',
-    blueBonnet = '#1972E7',
-    darkNavy = '#103765',
-    darkFont = '#1D1D1D',
+export enum Color {
+    backgroundBlue = '#E4F0FE',
+    brightGreen = '#6AD69B',
+    dark = '#1D1D1D',
     darkGrey = '#303030',
-    brightGreen = '#80B328',
+    darkNavy = '#103765',
+    disabledGrey = '#D2D6D8',
+    green = '#80B328',
+    grey = '#707070',
+    lightGreen = '#42D885',
     lightGrey = '#EFF2F3',
-    sunflower = '#FFC689',
-    peach = '#A4262C',
+    mediumGrey = '#9D9D9D',
+    offBlack = '#111111',
+    peach = '#EB4F56',
+    salmon = '#F1828F',
+    selectedBlue = '#1972E7',
+    shockBlue = '#1972E7',
+    sunflower = '#FBCA5E',
     white = '#FFF'
-    faintGrey = '#9D9D9D'
 }
 ```
 ```
@@ -41,40 +41,34 @@ enum Color {
 
 ## Text
 ```
-const textStyles = StyleSheet.create({    
-    large-caps: {
-        fontFamily: 'Montserrat-Bold',
-        fontSize: 20,
-        },
-
-    large-white: {
-        fontFamily: 'Montserrat-Bold',
-        fontSize: 20,
-        },
-
+export const textStyles = StyleSheet.create({
     large: {
         fontFamily: 'Montserrat-Bold',
-        fontSize: 16,
-        },
-
-    medium: {
-        fontFamily: 'Montserrat-Black',
-        fontSize: 20,
-       
+        fontSize: 20
     },
     regular: {
+        fontFamily: 'OpenSans-Regular',
+        fontSize: 16,
+        fontWeight: '400'
+    },
+    regularMontserrat: {
         fontFamily: 'Montserrat-Black',
         fontSize: 16,
         fontWeight: '400'
     },
     small: {
-        fontFamily: 'Montserrat-Black',
+        fontFamily: 'OpenSans-Regular',
         fontSize: 14,
+        fontWeight: '400'
+    },
+    tiny: {
+        fontFamily: 'OpenSans-Regular',
+        fontSize: 10,
         fontWeight: '400'
     },
     title: {
         fontFamily: 'Montserrat-Black',
-        fontSize: 20,
+        fontSize: 24,
         fontWeight: '700'
     }
 });
