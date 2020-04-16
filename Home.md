@@ -7,6 +7,7 @@
 ```
 export enum Color {
     backgroundBlue = '#E4F0FE',
+    backgroundBlueDark = '#398FFF',
     brightGreen = '#6AD69B',
     dark = '#1D1D1D',
     darkGrey = '#303030',
@@ -26,8 +27,26 @@ export enum Color {
     white = '#FFF'
 }
 ```
+
+## Theme
+
 ```
-// Card Shadows
+[Mode.DARK]: {
+    [Theme.BLUE]: {
+        backgroundColor: Color.backgroundBlueDark,
+        textColor: Color.white
+    }
+},
+[Mode.LIGHT]: {
+    [Theme.BLUE]: {
+       backgroundColor: Color.backgroundBlue,         
+       textColor: Color.selectedBlue
+    }
+}
+```
+
+## Shadows
+```
 .card-shadow {
    box-shadow: 0 0 0 1px rbga (0,0,0,0.06), 0 1px 3px 0 rgba (0,0,0,0.12), 0 2px 1px -1px rgba (0,0,0,0.08);
    transition: box-shadow 0.28s ease-in-out;
